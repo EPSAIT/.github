@@ -37,7 +37,7 @@
 These generated metrics comes with ABSOLUTELY NO
 WARRANTY, to the extent permitted by applicable law.
 
-Last generated: 8 Dec 2026, 10:49:16
+Last generated: 9 Dec 2026, 10:38:42
 </div><div class="stdin"><span class="ps1-path">epsait@metrics</span>:<span class="ps1-location">~</span># whoami</div><div class="stdout"><b>EPSAIT</b> registered=2y, uid=0, gid=5945
   organization with <b>4</b> members
 </div>
@@ -48,18 +48,18 @@ Last generated: 8 Dec 2026, 10:49:16
 dr-x  <b>   30</b>  packages
 
 <span class="diff error">@@ Unexpected error @@</span></div>
-<div class="stdin"><span class="ps1-path">epsait@metrics</span>:<span class="ps1-location">~</span># locale</div><div class="stdout"><b>TYPESCRIPT  </b> [#########           ] 41.40%
-<b>DART        </b> [#######             ] 30.98%
+<div class="stdin"><span class="ps1-path">epsait@metrics</span>:<span class="ps1-location">~</span># locale</div><div class="stdout"><b>TYPESCRIPT  </b> [#########           ] 41.45%
+<b>DART        </b> [#######             ] 30.94%
 <b>PYTHON      </b> [##                  ] 9.71 %
-<b>JAVASCRIPT  </b> [##                  ] 8.72 %
+<b>JAVASCRIPT  </b> [##                  ] 8.70 %
 <b>CSS         </b> [#                   ] 3.35 %
 <b>GO          </b> [#                   ] 2.46 %
 <b>HTML        </b> [#                   ] 2.04 %
-<b>PLPGSQL     </b> [#                   ] 1.34 %
+<b>PLPGSQL     </b> [#                   ] 1.33 %
 </div>
 
 
-<footer>Connection reset by 88.126.54.11</footer></pre>
+<footer>Connection reset by 213.178.39.18</footer></pre>
 
     </div>
     <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
