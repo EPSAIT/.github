@@ -4,30 +4,56 @@
 
 <br>
 
-We remove manual work and build the software your business needs. You work directly with the engineers who ship it.
+We remove manual work and build the software your business needs. You talk to the engineers who write it, from the first call to production.
 
-**[Website](https://epsait.com/en)** &nbsp;·&nbsp; **[Book a 15-minute call](https://cal.com/epsait/15min)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/company/epsait)** &nbsp;·&nbsp; **[X](https://x.com/EPSAIT_LLC)** &nbsp;·&nbsp; **[info@epsait.com](mailto:info@epsait.com)**
+**[Website](https://epsait.com/en)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/company/epsait)** &nbsp;·&nbsp; **[X](https://x.com/EPSAIT_LLC)** &nbsp;·&nbsp; **[info@epsait.com](mailto:info@epsait.com)**
 
-## What we do
+## What we build
 
-| Service | What it covers |
-| :--- | :--- |
-| **[Applied AI](https://epsait.com/en/services/ai)** | Document processing, internal search over company data, triage assistants |
-| **[Automation](https://epsait.com/en/services/automation)** | Invoice syncing, ERP and CRM updates, approval flows |
-| **[Software development](https://epsait.com/en/services/development)** | Client portals, internal operations tools, APIs, custom web products |
-| **[Data & analytics](https://epsait.com/en/services/data)** | Live dashboards, automated reporting, unified data pipelines |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://epsait.com/en/services/ai">Applied AI</a></h3>
+      <p>Document processing, search over your company's data, and assistants that sort incoming work.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://epsait.com/en/services/automation">Automation</a></h3>
+      <p>Invoices, ERP and CRM updates, and approvals, with no copying and pasting.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://epsait.com/en/services/development">Software development</a></h3>
+      <p>Client portals, internal tools, APIs and web products, new or modernized.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://epsait.com/en/services/data">Data & analytics</a></h3>
+      <p>Live dashboards, automatic reports, and one reliable source for your data.</p>
+    </td>
+  </tr>
+</table>
 
-## How we work
+## How a project goes
 
-- **Direct access** to the engineers building your project.
-- **NDA** from the first conversation.
-- **Clear scope**, with pricing agreed before kickoff.
-- **A first verifiable deliverable within 14 days.**
+1. **Diagnostic sprint, 1 to 2 weeks.** We study your process and your systems. You get the architecture, the scope and a fixed price before you commit to a build.
+2. **Production pilot, 4 to 8 weeks.** We build it and put it into production, with a working increment every 2 weeks.
+3. **Continuous operation, if you need it.** The same engineers keep it running and make it grow.
 
-## Our product
+## A product of ours
 
-**[MacroPlanner](https://macroplanner.net)**: log meals in seconds, track macros, recipes and habits, and share your diary with your nutritionist in real time.
+<table>
+  <tr>
+    <td width="46%">
+      <a href="https://macroplanner.net"><img src="assets/macroplanner.png" alt="MacroPlanner: log your meals with AI in seconds"></a>
+    </td>
+    <td valign="top">
+      <h3><a href="https://macroplanner.net">MacroPlanner</a></h3>
+      <p>A nutrition app that logs a meal from a photo or a sentence. The AI writes a draft and you have the last word.</p>
+      <p>It keeps macros, recipes and habits in one diary, which you can share with your nutritionist in real time.</p>
+    </td>
+  </tr>
+</table>
 
-## Technology
+## Tell us what slows you down
 
-TypeScript · Next.js · Python · Go · PostgreSQL · Docker · Kubernetes · AWS · Google Cloud · Cloudflare
+**[Book a 15-minute call](https://cal.com/epsait/15min)** or **[write to us](https://epsait.com/en/contact)**. You will talk to an engineer.
