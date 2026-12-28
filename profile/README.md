@@ -1,5 +1,5 @@
 <a href="https://epsait.com/en">
-  <img src="assets/banner.png" alt="EPSAIT. Engineering and AI for teams that move fast." width="100%">
+  <img src="assets/banner.png" alt="EPSAIT. Software, AI and automation built for production." width="100%">
 </a>
 
 <br>
